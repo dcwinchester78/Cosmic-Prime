@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Prime Tester",
+  "description": "A Silver Surfer themed educational tool to test for prime numbers, capable of handling large integers with cosmic wisdom provided by Gemini.",
+  "requestFramePermissions": []
+}
